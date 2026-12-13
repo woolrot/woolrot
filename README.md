@@ -1,3 +1,3 @@
 <div align="center">
-$\color{#778c9e}{\text{wip}}
+$\color{93CAED}{\text{wip}}$
 </div>
