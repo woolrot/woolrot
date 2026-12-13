@@ -1,5 +1,5 @@
 <div align="center">
   
-$\color{#A7A6D8}{\text{wip}}$
+$\color{#A0D9EF}{\text{wip}}$
 
 </div>
