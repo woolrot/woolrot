@@ -8,3 +8,11 @@
 $\color{#A0D9EF}{\text{wip}}$
 
 </div>
+
+
+<p align="center">
+  <sub>
+    <a href="https://none/">ata wip</a>
+    <a href="https://none">prns.cc wip</a>
+  </sub>
+</p>
