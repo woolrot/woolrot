@@ -11,8 +11,6 @@ $\color{#A0D9EF}{\text{wip}}$
 
 
 <p align="center">
-  <sub>
-    <a href="https://none/">ata wip</a>
-    <a href="https://none">prns.cc wip</a>
-  </sub>
+    <a href="https://none/">wip</a>
+    <a href="https://none">wip</a>
 </p>
