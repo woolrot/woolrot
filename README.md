@@ -5,7 +5,7 @@
 
 <div align="center">
   
-$\color{#A0D9EF}{\text{wip}}$
+$\color{#A0D9EF}{\text{work in progress}}$
 
 </div>
 
