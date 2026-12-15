@@ -11,6 +11,6 @@ $\color{#A0D9EF}{\text{work in progress}}$
 
 
 <p align="center">
-    <a href="https://(https://woolrot.atabook.org/)/">ata</a>
+    <a href="https://woolrot.atabook.org">ata</a>
     <a href="https://none">wip</a>
 </p>
