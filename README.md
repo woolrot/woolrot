@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ruffledram&label=stalkers&color=354FD1&style=flat-square">
+  <img src="https://komarev.com/ghpvc/?username=ruffledram&label=viewers&color=354FD1&style=flat-square">
 </p>
 
 <p align="center">
