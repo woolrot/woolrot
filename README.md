@@ -12,7 +12,11 @@
 
 <div align="center">
   
-$\color{#A0D9EF}{\text{work in progress}}$
+$\color{#5835C9}{\text{Hello, I'm Ruffy or Spamton.}}$
+
+$\color{#8064E8}{\text{He/Him or They/Them}}$
+
+$\color{#A99AF2}{\text{any int !}}$
 
 </div>
 
