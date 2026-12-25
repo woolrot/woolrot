@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  $\tiny\color{#9069d4}{\text{art by delicisdeals on tumblr!}}$
+  $\tiny\color{#6476D1}{\text{art by delicisdeals on tumblr!}}$
 </p>
 
 <div align="center"> 
@@ -18,7 +18,7 @@ $\color{#894FDB}{\text{sign ata ⸝⸝ read links}}$
 
 
 <p align="center">
-    <a href="https://woolrot.atabook.org">❤︎</a> $\color{#de668c}{\text{ata}}$
-    <a href="https://pronouns.cc/@heavenlybody">❤︎</a> $\color{#de668c}{\text{prn.cc}}$
-    <a href="https://www.patreon.com/cw/HyperzChaos">❤︎</a> $\color{#de668c}{\text{patreon}}$
+    <a href="https://woolrot.atabook.org">❤︎</a> $\color{#D164CC}{\text{ata}}$
+    <a href="https://pronouns.cc/@heavenlybody">❤︎</a> $\color{#CF5D88}{\text{prn.cc}}$
+    <a href="https://www.patreon.com/cw/HyperzChaos">❤︎</a> $\color{#CF5D6A}{\text{patreon}}$
 </p>
