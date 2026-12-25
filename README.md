@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ruffledram&label=stalkers&color=6535D8&style=flat-square">
+  <img src="https://komarev.com/ghpvc/?username=ruffledram&label=stalkers&color=354FD1&style=flat-square">
 </p>
 
 <p align="center">
@@ -12,13 +12,13 @@
 
 <div align="center"> 
 
-$\color{#354FD1}{\text{sign ata ⸝⸝ read links}}$
+$\color{#42BFE8}{\text{sign ata ⸝⸝ read links}}$
 
 </div>
 
 
 <p align="center">
-    <a href="https://woolrot.atabook.org">❤︎</a> $\color{#6246D8}{\text{ata}}$
+    <a href="https://woolrot.atabook.org">❤︎</a> $\color{#354FD1}{\text{ata}}$
     <a href="https://pronouns.cc/@heavenlybody">❤︎</a> $\color{#42BFE8}{\text{prn.cc}}$
     <a href="https://www.patreon.com/cw/HyperzChaos">❤︎</a> $\color{#354FD1}{\text{patreon}}$
 </p>
