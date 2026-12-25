@@ -10,18 +10,16 @@
   $\tiny\color{#6535D8}{\text{art by delicisdeals on tumblr!}}$
 </p>
 
-<div align="center">
-  
-$\color{#285BFF}{\text{Hello,}}$ $\color{#4169E8}{\text{I'm}}$ $\color{#6961F5}{\text{Ruffy}}$ $\color{#8069ED}{\text{or}}$ $\color{#9678E8}{\text{Spamton.}}$
+<div align="center"> 
+$\color{#354FD1}{\text{Hello,}}$ $\color{#6246D8}{\text{I'm}}$ $\color{#9149E8}{\text{Ruffy}}$ $\color{#B45BEA}{\text{or}}$ $\color{#6485ED}{\text{Spamton.}}$
 
-$\color{#285BFF}{\text{He/Him}}$ $\color{#4169E8}{\text{or}}$ $\color{#6961F5}{\text{They/Them}}$
+$\color{#354FD1}{\text{He/Him}}$ $\color{#6246D8}{\text{or}}$ $\color{#42BFE8}{\text{They/Them}}$
 
-$\color{#4169E8}{\text{any}}$ $\color{#6961F5}{\text{int}}$ $\color{#75CFF0}{\text{!}}$
-
+$\color{#6246D8}{\text{any}}$ $\color{#6485ED}{\text{int}}$ $\color{#42BFE8}{\text{!}}$
 </div>
 
 
 <p align="center">
-    <a href="https://woolrot.atabook.org">‪‪❤︎‬</a> ata
-    <a href="https://pronouns.cc/@heavenlybody">‪‪❤︎‬</a> prn.cc
+    <a href="https://woolrot.atabook.org">❤︎</a> $\tiny\color{#6246D8}{\text{ata}}$
+    <a href="https://pronouns.cc/@heavenlybody">❤︎</a> $\tiny\color{#42BFE8}{\text{prn.cc}}$
 </p>
