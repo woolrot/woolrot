@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  $\tiny\color{#6476D1}{\text{art by delicisdeals on tumblr!}}$
+  $\tiny\color{#756BE8}{\text{art by delicisdeals on tumblr!}}$
 </p>
 
 <div align="center"> 
