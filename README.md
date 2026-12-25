@@ -12,11 +12,11 @@
 
 <div align="center">
   
-$\color{#5835C9}{\text{Hello, I'm Ruffy or Spamton.}}$
+$\color{#285BFF}{\text{Hello, I'm Ruffy or Spamton.}}$
 
-$\color{#8064E8}{\text{He/Him or They/Them}}$
+$\color{#4169E8}{\text{He/Him or They/Them}}$
 
-$\color{#A99AF2}{\text{any int !}}$
+$\color{#6961F5}{\text{any int !}}$
 
 </div>
 
