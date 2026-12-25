@@ -20,4 +20,5 @@ $\color{#354FD1}{\text{read links}}$
 <p align="center">
     <a href="https://woolrot.atabook.org">❤︎</a> $\color{#6246D8}{\text{ata}}$
     <a href="https://pronouns.cc/@heavenlybody">❤︎</a> $\color{#42BFE8}{\text{prn.cc}}$
+    <a href="https://www.patreon.com/cw/HyperzChaos">❤︎</a> $\color{#354FD1}{\text{patreon}}$
 </p>
