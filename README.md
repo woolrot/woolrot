@@ -16,7 +16,8 @@ $\color{#354FD1}{\text{Hello,}}$ $\color{#6246D8}{\text{I'm}}$ $\color{#9149E8}{
 
 $\color{#354FD1}{\text{He/Him}}$ $\color{#6246D8}{\text{or}}$ $\color{#42BFE8}{\text{They/Them}}$
 
-$\color{#6246D8}{\text{any}}$ $\color{#6485ED}{\text{int}}$ $\color{#42BFE8}{\text{!}}$
+$\color{#6485ED}{\text{int}}$ $\color{#42BFE8}{\text{!}}$
+
 </div>
 
 
