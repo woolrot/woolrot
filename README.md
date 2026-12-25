@@ -19,6 +19,6 @@ $\color{#894FDB}{\text{sign ata ⸝⸝ read links}}$
 
 <p align="center">
     <a href="https://woolrot.atabook.org">❤︎</a> $\color{#D164CC}{\text{ata}}$
-    <a href="https://pronouns.cc/@heavenlybody">❤︎</a> $\color{#CF5D88}{\text{prn.cc}}$
-    <a href="https://www.patreon.com/cw/HyperzChaos">❤︎</a> $\color{#CF5D6A}{\text{patreon}}$
+    <a href="https://pronouns.cc/@heavenlybody">❤︎</a> $\color{#D164CC}{\text{prn.cc}}$
+    <a href="https://www.patreon.com/cw/HyperzChaos">❤︎</a> $\color{#D164CC}{\text{patreon}}$
 </p>
