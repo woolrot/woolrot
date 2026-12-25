@@ -11,8 +11,6 @@
 </p>
 
 <div align="center"> 
-  
-$\color{#354FD1}{\text{Hello,}}$ $\color{#6246D8}{\text{I'm}}$ $\color{#9149E8}{\text{Ruffy}}$ $\color{#B45BEA}{\text{or}}$ $\color{#6485ED}{\text{Spamton.}}$
 
 $\color{#354FD1}{\text{read links}}$
 
