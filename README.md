@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="" width="350">
+  <img src="" width="0">
 </p>
 
 <p align="center">
-  $\tiny\color{#756BE8}{\text{art by delicisdeals on tumblr!}}$
+  $\tiny\color{#756BE8}{\text{wip!}}$
 </p>
 
 <div align="center"> 
