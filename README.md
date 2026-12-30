@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ruffledram&label=viewers&color=000000&style=flat-square">
+  <img src="https://komarev.com/ghpvc/?username=ruffledram&label=viewers&color=#afe0de&style=flat-square">
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 
 <p align="center">
-  $\color{#fa7789}{\text{wip!}}$
+  $\color{#f97787}{\text{wip!}}$
 </p>
 
 <div align="center"> 
