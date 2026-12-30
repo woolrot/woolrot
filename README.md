@@ -4,7 +4,7 @@
 
 
 <p align="center">
-  $\big\color{#FFFFFF}{\text{wip!}}$
+  $\color{#FFFFFF}{\text{wip!}}$
 </p>
 
 <div align="center"> 
