@@ -11,10 +11,6 @@
 </p>
 
 
-<p align="center">
-  $\color{#f97787}{\text{wip!}}$
-</p>
-
 <div align="center"> 
 
 $\color{#afe0de}{\text{sign ata ⸝⸝ read links}}$
