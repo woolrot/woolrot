@@ -7,18 +7,18 @@
 </p>
 
 <p align="center">
-  $\tiny\color{#756BE8}{\text{wip!}}$
+  $\tiny\color{#FFFFFF}{\text{wip!}}$
 </p>
 
 <div align="center"> 
 
-$\color{#894FDB}{\text{sign ata ⸝⸝ read links}}$
+$\color{#FFFFFF}{\text{sign ata ⸝⸝ read links}}$
 
 </div>
 
 
 <p align="center">
-    <a href="https://rvffled.atabook.org/">❤︎</a> $\color{#D164CC}{\text{ata}}$
-    <a href="https://pronouns.cc/@heavenlybody">❤︎</a> $\color{#D164CC}{\text{prn.cc}}$
-    <a href="https://www.patreon.com/cw/HyperzChaos">❤︎</a> $\color{#D164CC}{\text{patreon}}$
+    <a href="https://rvffled.atabook.org/">❤︎</a> $\color{#FFFFFF}{\text{ata}}$
+    <a href="https://pronouns.cc/@heavenlybody">❤︎</a> $\color{#FFFFFF}{\text{prn.cc}}$
+    <a href="https://www.patreon.com/cw/HyperzChaos">❤︎</a> $\color{#FFFFFF}{\text{patreon}}$
 </p>
