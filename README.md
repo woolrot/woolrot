@@ -12,13 +12,6 @@
 
 <div align="center"> 
 
-$\color{#820f25}{\text{Ruffy}}$ㅤㅤㅤ
-$\color{#fdbbda}{\text{Or}}$ㅤㅤㅤ
-$\color{#feeef9}{\text{Spamton}}$
-</div>
-
-<div align="center"> 
-
 $\color{#820f25}{\text{sign ata}}$ㅤㅤㅤ
 $\color{#fdbbda}{\text{⸝⸝}}$ㅤㅤㅤ
 $\color{#feeef9}{\text{read links}}$
