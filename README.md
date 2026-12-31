@@ -13,8 +13,9 @@
 
 <div align="center"> 
 
-$\color{#fdbbda}{\text{sign ata     ⸝⸝     read links}}$
-
+$\color{#820f25}{\text{sign ata}}$ㅤㅤㅤ
+$\color{#fdbbda}{\text{⸝⸝}}$ㅤㅤㅤ
+$\color{#feeef9}{\text{read links}}$
 
 </div>
 
