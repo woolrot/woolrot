@@ -13,7 +13,7 @@
 
 <div align="center"> 
 
-$\color{#fdbbda}{\text{sign ataㅤㅤㅤ⸝⸝ㅤㅤㅤread links}}$
+$\color{#fdbbda}{\text{sign ata     ⸝⸝     read links}}$
 
 
 </div>
