@@ -13,14 +13,14 @@
 
 <div align="center"> 
 
-$\color{#fdbbda}{\text{sign ata ⸝⸝ read links}}$
+$\color{#fdbbda}{\text{sign ataㅤㅤㅤ⸝⸝ㅤㅤㅤread links}}$
 
 
 </div>
 
 
 <p align="center">
-    <a href="https://rvffled.atabook.org/">❤︎</a> $\color{#820f25}{\text{ata}}$
-    <a href="https://pronouns.cc/@heavenlybody">❤︎</a> $\color{#fdbbda}{\text{prn.cc}}$
-    <a href="https://www.patreon.com/cw/HyperzChaos">❤︎</a> $\color{#feeef9}{\text{patreon}}$
+    <a href="https://rvffled.atabook.org/">❤︎</a> $\color{#820f25}{\text{ata}}$ㅤㅤㅤ
+    <a href="https://pronouns.cc/@heavenlybody">❤︎</a> $\color{#fdbbda}{\text{prn.cc}}$ㅤㅤㅤ
+    <a href="https://www.patreon.com/cw/HyperzChaos">❤︎</a> $\color{#feeef9}{\text{patreon}}$ㅤㅤㅤ
 </p>
