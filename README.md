@@ -10,6 +10,12 @@
   $\tiny\color{#820f25}{\text{art by ilikcanele on tumblr}}$
 </p>
 
+<div align="center"> 
+
+$\color{#820f25}{\text{Ruffy}}$ㅤㅤㅤ
+$\color{#fdbbda}{\text{He/Him or It/It's}}$ㅤㅤㅤ
+
+</div>
 
 <div align="center"> 
 
