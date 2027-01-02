@@ -21,6 +21,6 @@ $\color{#feeef9}{\text{read links}}$
 
 <p align="center">
     <a href="https://rvffled.atabook.org/">❤︎</a> $\color{#820f25}{\text{ata}}$ㅤㅤㅤ
-    <a href="https://pronouns.cc">❤︎</a> $\color{#fdbbda}{\text{wip}}$ㅤㅤㅤ
+    <a href="https://pronouns.cc/@heavenlybody">❤︎</a> $\color{#fdbbda}{\text{pronouns.cc}}$ㅤㅤㅤ
     <a href="https://www.patreon.com/cw/HyperzChaos">❤︎</a> $\color{#feeef9}{\text{patreon}}$ㅤㅤㅤ
 </p>
